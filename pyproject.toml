@@ -1,0 +1,16 @@
+[project]
+name = "notebooklm-mcp"
+version = "1.0.0"
+description = "Complete Model Context Protocol (MCP) server for Google NotebookLM — all features, one server"
+authors = [{ name = "Hermes Agent" }]
+license = { text = "MIT" }
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "notebooklm-py>=0.6.0,<0.7.0",
+]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.backends._legacy:_Backend"

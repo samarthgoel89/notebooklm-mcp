@@ -1,0 +1,35 @@
+# NotebookLM MCP Server
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+notebooklm-mcp-venv/
+
+# Authentication (notebooklm-py stores session here)
+.notebooklm/
+
+# Playwright browsers
+chromium_headless_shell-*/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
